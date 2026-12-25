@@ -1,0 +1,4 @@
+interface:
+  display_name: "旅行路线规划与核验"
+  short_description: "按预算规划人文徒步行程，倒推末班、核验换乘并同步地图与行前清单"
+  default_prompt: "用 $trip-route-planner 规划或更新我的行程，核对换乘、末班车、学生优惠和总预算，并同步地图和行前清单。"
